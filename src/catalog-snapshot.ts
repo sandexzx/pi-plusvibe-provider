@@ -5,12 +5,12 @@
  *   https://plusvibeapi.ru/api/integrations/pi.models.json
  *   https://plusvibeapi.ru/api/catalog
  *
- * Generated: 2026-12-17T07:13:11.864Z
+ * Generated: 2026-12-18T17:21:08.630Z
  */
 
 import type { CatalogModel } from "./catalog.ts"
 
-export const SNAPSHOT_GENERATED_AT = "2026-12-17T07:13:11.864Z"
+export const SNAPSHOT_GENERATED_AT = "2026-12-18T17:21:08.630Z"
 
 export const SNAPSHOT_MODELS: CatalogModel[] = [
   {
@@ -132,10 +132,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "Anthropic",
     "costRub": {
-      "input": 535,
-      "output": 2671,
-      "cacheRead": 13.38,
-      "cacheWrite": 668.75
+      "input": 289.15,
+      "output": 1445.72,
+      "cacheRead": 7.23,
+      "cacheWrite": 361.44
     }
   },
   {
@@ -298,14 +298,14 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
       "text",
       "image"
     ],
-    "contextWindow": 1000000,
+    "contextWindow": 600000,
     "maxTokens": 32000,
     "maker": "DeepSeek",
     "costRub": {
-      "input": 2.42,
-      "output": 3.87,
-      "cacheRead": 0.48,
-      "cacheWrite": 2.42
+      "input": 3,
+      "output": 12,
+      "cacheRead": 0.06,
+      "cacheWrite": 3
     }
   },
   {
@@ -316,14 +316,14 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
       "text",
       "image"
     ],
-    "contextWindow": 1000000,
+    "contextWindow": 600000,
     "maxTokens": 32000,
     "maker": "DeepSeek",
     "costRub": {
-      "input": 0.88,
-      "output": 4.4,
-      "cacheRead": 0.09,
-      "cacheWrite": 0.88
+      "input": 2,
+      "output": 8,
+      "cacheRead": 0.33,
+      "cacheWrite": 2
     }
   },
   {
@@ -403,7 +403,7 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
       "text",
       "image"
     ],
-    "contextWindow": 1000000,
+    "contextWindow": 600000,
     "maxTokens": 32000,
     "maker": "DeepSeek",
     "costRub": {
@@ -425,10 +425,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "DeepSeek",
     "costRub": {
-      "input": 19,
-      "output": 74,
-      "cacheRead": 0.38,
-      "cacheWrite": 19
+      "input": 6,
+      "output": 35,
+      "cacheRead": 0.6,
+      "cacheWrite": 6
     }
   },
   {
@@ -497,10 +497,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "DeepSeek",
     "costRub": {
-      "input": 3.63,
-      "output": 4.36,
-      "cacheRead": 0.51,
-      "cacheWrite": 3.63
+      "input": 8,
+      "output": 22,
+      "cacheRead": 1.22,
+      "cacheWrite": 8
     }
   },
   {
@@ -583,13 +583,13 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
       "image"
     ],
     "contextWindow": 262144,
-    "maxTokens": 32000,
+    "maxTokens": 16000,
     "maker": "Google",
     "costRub": {
-      "input": 12.75,
-      "output": 48.16,
-      "cacheRead": 7.08,
-      "cacheWrite": 12.75
+      "input": 12.83,
+      "output": 38.47,
+      "cacheRead": 1.28,
+      "cacheWrite": 12.83
     }
   },
   {
@@ -693,10 +693,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "Google",
     "costRub": {
-      "input": 22,
-      "output": 132,
-      "cacheRead": 0,
-      "cacheWrite": 0
+      "input": 20,
+      "output": 116,
+      "cacheRead": 2,
+      "cacheWrite": 20
     }
   },
   {
@@ -736,29 +736,6 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     }
   },
   {
-    "id": "google/gemini-4-argon",
-    "name": "Gemini 4 Argon",
-    "reasoning": true,
-    "input": [
-      "text",
-      "image"
-    ],
-    "contextWindow": 1000000,
-    "maxTokens": 32000,
-    "maker": "Google",
-    "costRub": {
-      "input": 78,
-      "output": 382,
-      "cacheRead": 5,
-      "cacheWrite": 96
-    },
-    "thinkingLevels": [
-      "low",
-      "medium",
-      "high"
-    ]
-  },
-  {
     "id": "google/gemini-4-carbon",
     "name": "Gemini 4 Carbon",
     "reasoning": true,
@@ -793,9 +770,9 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "Google",
     "costRub": {
-      "input": 16.5,
-      "output": 82.5,
-      "cacheRead": 0.83,
+      "input": 29,
+      "output": 145,
+      "cacheRead": 1.45,
       "cacheWrite": 0
     }
   },
@@ -862,7 +839,7 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
       "input": 0.59,
       "output": 2.93,
       "cacheRead": 0.06,
-      "cacheWrite": 0.73
+      "cacheWrite": 0.59
     },
     "thinkingLevels": [
       "minimal",
@@ -885,10 +862,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "OpenAI",
     "costRub": {
-      "input": 11,
-      "output": 55,
-      "cacheRead": 1.1,
-      "cacheWrite": 13.75
+      "input": 11.73,
+      "output": 58.67,
+      "cacheRead": 1.17,
+      "cacheWrite": 14.67
     },
     "thinkingLevels": [
       "minimal",
@@ -1075,7 +1052,8 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "name": "Tencent Hy4 Flash",
     "reasoning": true,
     "input": [
-      "text"
+      "text",
+      "image"
     ],
     "contextWindow": 1048576,
     "maxTokens": 32000,
@@ -1114,6 +1092,28 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     ]
   },
   {
+    "id": "hydra-1-flash",
+    "name": "Hydra 1 Flash",
+    "reasoning": true,
+    "input": [
+      "text"
+    ],
+    "contextWindow": 1048576,
+    "maxTokens": 32000,
+    "maker": "Perplexity",
+    "costRub": {
+      "input": 22,
+      "output": 74,
+      "cacheRead": 4.4,
+      "cacheWrite": 22
+    },
+    "thinkingLevels": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  {
     "id": "inkling-2-small",
     "name": "Inkling 2 Small",
     "reasoning": true,
@@ -1127,8 +1127,8 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "costRub": {
       "input": 22,
       "output": 74,
-      "cacheRead": 0,
-      "cacheWrite": 0
+      "cacheRead": 4.4,
+      "cacheWrite": 22
     },
     "thinkingLevels": [
       "low",
@@ -1165,10 +1165,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "Moonshot",
     "costRub": {
-      "input": 18.86,
-      "output": 94.29,
-      "cacheRead": 1.89,
-      "cacheWrite": 37.72
+      "input": 9,
+      "output": 42,
+      "cacheRead": 1.81,
+      "cacheWrite": 6.3
     },
     "thinkingLevels": [
       "low",
@@ -1278,10 +1278,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "MiniMax",
     "costRub": {
-      "input": 59,
-      "output": 228,
-      "cacheRead": 5.9,
-      "cacheWrite": 59
+      "input": 34,
+      "output": 131,
+      "cacheRead": 3.4,
+      "cacheWrite": 34
     }
   },
   {
@@ -1336,6 +1336,52 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
       "cacheRead": 0.3,
       "cacheWrite": 3
     }
+  },
+  {
+    "id": "mistral-5-flash",
+    "name": "Mistral 5 Flash",
+    "reasoning": true,
+    "input": [
+      "text",
+      "image"
+    ],
+    "contextWindow": 1048576,
+    "maxTokens": 32000,
+    "maker": "Mistral AI",
+    "costRub": {
+      "input": 17,
+      "output": 47,
+      "cacheRead": 2.04,
+      "cacheWrite": 17
+    },
+    "thinkingLevels": [
+      "low",
+      "high",
+      "max"
+    ]
+  },
+  {
+    "id": "mistral-5-nano",
+    "name": "Mistral 5 Nano",
+    "reasoning": true,
+    "input": [
+      "text",
+      "image"
+    ],
+    "contextWindow": 1048576,
+    "maxTokens": 32000,
+    "maker": "Mistral AI",
+    "costRub": {
+      "input": 9,
+      "output": 24,
+      "cacheRead": 1.08,
+      "cacheWrite": 9
+    },
+    "thinkingLevels": [
+      "low",
+      "high",
+      "max"
+    ]
   },
   {
     "id": "mistralai/mistral-large-4",
@@ -1496,10 +1542,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "OpenAI",
     "costRub": {
-      "input": 1.18,
-      "output": 7.05,
-      "cacheRead": 0.12,
-      "cacheWrite": 1.48
+      "input": 4.48,
+      "output": 17.92,
+      "cacheRead": 0.45,
+      "cacheWrite": 4.48
     },
     "thinkingLevels": [
       "minimal",
@@ -1841,10 +1887,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "Alibaba (Qwen)",
     "costRub": {
-      "input": 45,
-      "output": 134,
-      "cacheRead": 2.25,
-      "cacheWrite": 56.25
+      "input": 9,
+      "output": 25,
+      "cacheRead": 1.48,
+      "cacheWrite": 6.3
     },
     "thinkingLevels": [
       "low",
@@ -1892,24 +1938,6 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     ]
   },
   {
-    "id": "xiaomi/mimo-v2.5",
-    "name": "MiMo V2.5",
-    "reasoning": true,
-    "input": [
-      "text",
-      "image"
-    ],
-    "contextWindow": 1048576,
-    "maxTokens": 32000,
-    "maker": "Xiaomi",
-    "costRub": {
-      "input": 3.64,
-      "output": 7.27,
-      "cacheRead": 0.36,
-      "cacheWrite": 3.64
-    }
-  },
-  {
     "id": "z-ai/glm-5.2",
     "name": "GLM-5.2",
     "reasoning": true,
@@ -1955,10 +1983,10 @@ export const SNAPSHOT_MODELS: CatalogModel[] = [
     "maxTokens": 32000,
     "maker": "Zhipu AI",
     "costRub": {
-      "input": 4,
-      "output": 13,
-      "cacheRead": 0.4,
-      "cacheWrite": 4
+      "input": 1.7,
+      "output": 2.42,
+      "cacheRead": 0.26,
+      "cacheWrite": 1.31
     }
   },
   {
